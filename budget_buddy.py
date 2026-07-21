@@ -6,8 +6,7 @@ from datetime import date
 
 import gspread
 
-SHEET_ID = "1t2lhCmGjhqRKhAIX66pe7XJEE6icEA1HUH7hya2R1_A"
-BANK_ACCOUNT_TAB_GID = 637921414
+from config import SHEET_ID, BANK_ACCOUNT_TAB_GID
 
 
 def connect_to_sheet():
